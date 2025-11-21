@@ -1,12 +1,11 @@
 <div align="center">
-  <img src="https://via.placeholder.com/250x250?text=Logo+del+Proyecto" alt="Logo de PIONERA" width="250" />
-  <h1>PIONERA</h1>
+  <img src="Pionera logo.png" alt="Logo de PIONERA" width="250" />
   <h2>Potenciando la interoperabilidad en espacios de datos mediante inteligencia artificial</h2>
 </div>
 
 <br />
 
-## Sobre el Proyecto
+## Sobre el proyecto
 
 El proyecto PIONERA busca superar las barreras existentes en espacios de datos en relación a la interoperabilidad semántica entre datos. Esto se logrará mediante el desarrollo de componentes basados en inteligencia artificial (IA), tanto simbólica como subsimbólica, que permitan mejorar la interoperabilidad, tanto dentro de un espacio de datos como entre diferentes espacios de datos. 
 
@@ -22,4 +21,6 @@ Si tienes dudas sobre la implementación, encuentras un bug o estás interesado 
 
 Este trabajo ha recibido financiación del proyecto PIONERA (Potenciando la interoperabilidad en espacios de datos mediante inteligencia artificial), un proyecto financiado en el contexto de la convocatoria Productos y Servicios tecnológicos para Espacio de Datos del Ministerio para la Transformación Digital y de la Función Pública en el marco del PRTR financiado por Unión Europea (NextGenerationEU)
 
-<img src="https://via.placeholder.com/150x80?text=Logo+Entidad+1" alt="Logos financiación" width="150" />
+<div align="center">
+  <img src="Logos financiación.png" alt="Logos financiación" width="900" />
+</div>
